@@ -9,8 +9,6 @@ export default defineConfig({
   reporter: 'html',
   use: {
     baseURL: 'http://tauri.localhost',
-    trace: 'on-first-retry',
-    video: 'on-first-retry',
   },
   globalSetup: require.resolve('./global-setup'),
 });

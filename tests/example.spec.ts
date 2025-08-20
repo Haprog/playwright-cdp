@@ -13,7 +13,7 @@ test.describe('Tauri tests via CDP', () => {
   let page: Page;
 
   test.beforeAll(async () => {
-    browser = await chromium.connectOverCDP(process.env.CDP_WS_ENDPOINT!);
+    browser = await chromium.connectOverCDP(process.env.CDP_ENDPOINT_URL!);
     context = browser.contexts()[0];
     page = context.pages()[0];
     console.log(`page URL: ${page.url()}`);

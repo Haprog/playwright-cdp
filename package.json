@@ -1,13 +1,11 @@
 {
   "name": "playwright-cdp",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
   "scripts": {
     "test": "playwright test"
   },
-  "author": "",
-  "license": "ISC",
+  "author": "Kari Söderholm",
+  "license": "Unlicense",
   "devDependencies": {
     "@playwright/test": "^1.55.0",
     "@types/node": "^24.3.0"
