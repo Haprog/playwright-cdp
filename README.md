@@ -27,3 +27,9 @@ pnpm install
 ```shell
 pnpm test
 ```
+
+## Target app example
+
+See [tauri-cdp](https://github.com/Haprog/tauri-cdp) for an example Tauri 2 app that exposes CDP in debug builds and can be tested with this Playwright setup.
+
+The example tests in this repository should pass when this app example is running (with debug build).
